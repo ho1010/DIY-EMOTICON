@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "DIY Emoticon",
+    "slug": "diy-emoticon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "diy-emoticon",
+    "userInterfaceStyle": "automatic",
+    "owner": "여기에_Expo_유저네임_입력",
+    "updates": {
+      "url": "https://u.expo.dev/여기에_PROJECT_ID_입력"
+    },
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "이모티콘 생성을 위해 사진 접근이 필요합니다.",
+          "cameraPermission": "이모티콘 생성을 위해 카메라 접근이 필요합니다."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "생성된 이모티콘을 갤러리에 저장하려면 접근이 필요합니다.",
+          "savePhotosPermission": "생성된 이모티콘을 갤러리에 저장합니다.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
